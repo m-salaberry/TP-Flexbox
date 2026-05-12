@@ -1,5 +1,7 @@
 @import url(./container.css);
 @import url(./nav.css);
+@import url(./news.css);
+@import url(./footer.css);
 
 body{
     background-color: #ffffff;
