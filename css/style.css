@@ -1,8 +1,5 @@
-@import url(./styles/container.css);
-@import url(./styles/header.css);
-@import url(./styles/main.css);
-@import url(./styles/article.css);
-@import url(./styles/footer.css);
+@import url(./container.css);
+@import url(./nav.css);
 
 body{
     background-color: #ffffff;
